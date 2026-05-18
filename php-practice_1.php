@@ -15,8 +15,6 @@ echo "現在時刻は、" . date("Y年m月d日 H時i分s秒") . " です。 ";
 // Q4 条件分岐-1 if文
 $device = 'mac';
 
-$device = 'mac';
-
 if ($device === 'windows' ||
     $device === 'mac') {
     echo '使用OSは、' . $device . ' です。';
