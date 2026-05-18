@@ -15,15 +15,15 @@ echo "現在時刻は、" . date("Y年m月d日 H時i分s秒") . " です。 ";
 // Q4 条件分岐-1 if文
 $device = 'mac';
 
-if ($device === 'windows') {
-    echo '使用OSは、windowsです。';
+$device = 'mac';
+
+if ($device === 'windows' ||
+    $device === 'mac') {
+    echo '使用OSは、' . $device . ' です。';
 } else {
-    if ($device === 'mac') {
-        echo '使用OSは、macです。';
-    } else {
         echo 'どちらでもありません。';
-    }
 }
+
 
 // Q5 条件分岐-2 三項演算子
 $age = 20;
@@ -45,8 +45,8 @@ $prefectures = [
     '茨城県' => '水戸市' 
 ];
 
-foreach ($prefectures as $prefectures) {
-    echo $prefectures . "\n";
+foreach ($prefectures as $value) {
+    echo $value . "\n";
 }
 
 // Q8 連想配列-2
